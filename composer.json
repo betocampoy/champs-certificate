@@ -1,0 +1,28 @@
+{
+  "name": "betocampoy/champs-certificate",
+  "description": "Certificate component extracted from Champs for reading, validating, processing and opening digital certificates.",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.2",
+    "ext-json": "*",
+    "ext-openssl": "*",
+    "ext-libxml": "*",
+    "ext-dom": "*",
+    "ext-simplexml": "*"
+  },
+  "suggest": {
+    "setasign/fpdf": "Optional support for PDF generation in consumer applications.",
+    "endroid/qr-code": "Optional support for QR Code generation in consumer applications."
+  },
+  "autoload": {
+    "psr-4": {
+      "BetoCampoy\\Champs\\Certificate\\": "src/"
+    },
+    "files": [
+      "src/constants.php"
+    ]
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
